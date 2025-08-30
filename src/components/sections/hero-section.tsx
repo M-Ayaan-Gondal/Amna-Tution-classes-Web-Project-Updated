@@ -45,25 +45,16 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToContact }) => {
         ></div>
       </div>
 
-      {/* Background Image */}
-      <div className="absolute inset-0 opacity-20">
-        <img 
-          src={heroImage} 
-          alt="Students learning"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-hero/80"></div>
-      </div>
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto text-center text-white">
+        <div className="max-w-4xl mx-auto text-center text-white px-4">
           {/* Main Headline */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <h1 className="font-clash font-bold text-4xl md:text-5xl lg:text-6xl mb-6 leading-tight">
+            <h1 className="font-clash font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6 leading-tight">
               Transform Your Child's
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white to-accent animate-fade-in-up">
                 Academic Journey
@@ -116,7 +107,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToContact }) => {
 
           {/* CTA Buttons */}
           <motion.div
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+            className="flex flex-col sm:flex-row gap-4 justify-center items-center px-4"
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 1.2 }}
@@ -132,8 +123,8 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToContact }) => {
             <Button
               variant="outline"
               size="lg"
-              onClick={callClick}
-              className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm min-w-[200px]"
+              onClick={onScrollToContact}
+              className="border-white/30 text-purple-600 bg-white hover:bg-white/90 backdrop-blur-sm min-w-[200px]"
             >
               <Phone className="w-5 h-5 mr-2" />
               Call Now

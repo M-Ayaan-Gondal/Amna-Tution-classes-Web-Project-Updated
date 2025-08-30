@@ -55,11 +55,7 @@ const Navigation: React.FC<NavigationProps> = ({ onScrollToSection }) => {
   return (
     <>
       <motion.nav 
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled 
-            ? 'bg-card/95 backdrop-blur-lg shadow-medium border-b border-border/50' 
-            : 'bg-transparent'
-        }`}
+        className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-lg shadow-medium border-b border-border/20 transition-all duration-300"
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.6 }}
@@ -104,15 +100,15 @@ const Navigation: React.FC<NavigationProps> = ({ onScrollToSection }) => {
               <Button
                 variant="outline"
                 size="sm"
-                onClick={callClick}
-                className="bg-card/50 border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground"
+                onClick={() => onScrollToSection('contact')}
+                className="bg-white border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground"
               >
                 <Phone className="w-4 h-4 mr-2" />
                 Call Now
               </Button>
               <Button
                 size="sm"
-                onClick={whatsappClick}
+                onClick={() => onScrollToSection('contact')}
                 className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
               >
                 <MessageCircle className="w-4 h-4 mr-2" />
@@ -184,14 +180,14 @@ const Navigation: React.FC<NavigationProps> = ({ onScrollToSection }) => {
                 <div className="flex flex-col space-y-3">
                   <Button
                     variant="outline"
-                    onClick={callClick}
-                    className="w-full bg-card border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground"
+                    onClick={() => handleNavClick('contact')}
+                    className="w-full bg-white border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground"
                   >
                     <Phone className="w-4 h-4 mr-2" />
                     Call Now
                   </Button>
                   <Button
-                    onClick={whatsappClick}
+                    onClick={() => handleNavClick('contact')}
                     className="w-full bg-gradient-primary hover:shadow-glow transition-all duration-300"
                   >
                     <MessageCircle className="w-4 h-4 mr-2" />
