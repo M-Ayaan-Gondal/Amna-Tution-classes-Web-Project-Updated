@@ -297,7 +297,7 @@ I want to book a free demo class.`;
                         <SelectTrigger className={`mt-1 ${formErrors.class ? 'border-destructive' : ''}`}>
                           <SelectValue placeholder="Select class" />
                         </SelectTrigger>
-                        <SelectContent>
+                        <SelectContent className="bg-card border-border shadow-large z-50">
                           {classOptions.map((option) => (
                             <SelectItem key={option} value={option}>
                               {option}
@@ -321,7 +321,7 @@ I want to book a free demo class.`;
                         <SelectTrigger className={`mt-1 ${formErrors.subject ? 'border-destructive' : ''}`}>
                           <SelectValue placeholder="Select subject" />
                         </SelectTrigger>
-                        <SelectContent>
+                        <SelectContent className="bg-card border-border shadow-large z-50">
                           {subjectOptions.map((option) => (
                             <SelectItem key={option} value={option}>
                               {option}
