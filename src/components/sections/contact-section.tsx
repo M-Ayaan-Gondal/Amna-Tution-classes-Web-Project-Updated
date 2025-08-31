@@ -87,7 +87,7 @@ const ContactSection: React.FC<ContactSectionProps> = () => {
     } else {
       const phoneRegex = /^(\+92|0)3\d{9}$/;
       if (!phoneRegex.test(formData.phone.trim())) {
-        errors.phone = 'Please enter a valid Pakistan mobile number (03XXXXXXXXX or +923XXXXXXXXX)';
+        errors.phone = 'Please enter a valid Pakistan mobile number (03228901832 format)';
       }
     }
 
@@ -147,10 +147,10 @@ Phone: ${normalizedPhone}
 Email: ${formData.email || '-'}
 Message: ${formData.message || '-'}
 
-I want to book a free demo class.`;
+I want to get my best admission.`;
 
       const encodedMessage = encodeURIComponent(message);
-      const whatsappURL = `https://wa.me/9231029892053?text=${encodedMessage}`;
+      const whatsappURL = `https://wa.me/923228901832?text=${encodedMessage}`;
       
       // Show success message
       toast({
@@ -187,22 +187,6 @@ I want to book a free demo class.`;
 
   const contactInfo = [
     {
-      icon: Phone,
-      title: 'Phone & WhatsApp',
-      value: '031029892053',
-      link: 'tel:+9231029892053',
-      color: 'text-primary',
-      bgColor: 'bg-primary/10',
-    },
-    {
-      icon: MessageCircle,
-      title: 'WhatsApp Direct',
-      value: 'Chat with us now',
-      link: 'https://wa.me/9231029892053?text=Hello%20Amna%20Tution%20Classes',
-      color: 'text-green-600',
-      bgColor: 'bg-green-100',
-    },
-    {
       icon: Mail,
       title: 'Email',
       value: 'amna@gmail.com',
@@ -238,12 +222,12 @@ I want to book a free demo class.`;
             Contact Us
           </motion.span>
           <h2 className="font-clash font-bold text-3xl md:text-4xl lg:text-5xl mb-6 text-foreground">
-            Book Your Free
-            <span className="block text-primary">Demo Class</span>
+            Get Your Best
+            <span className="block text-primary">Admission</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Ready to start your child's academic journey? Fill out the form below and we'll 
-            contact you to schedule a free demo class.
+            contact you within 24 hours. Location: Pakistan, Karachi, Baldia, Sector 5-J, Near Allied School.
           </p>
         </motion.div>
 
@@ -258,9 +242,9 @@ I want to book a free demo class.`;
             <Card className="bg-gradient-card border-border/50 shadow-medium">
               <CardHeader>
                 <h3 className="font-clash font-bold text-2xl text-foreground">
-                  Book Free Demo Class
+                  Get Your Best Admission
                 </h3>
-                <p className="text-muted-foreground">
+<p className="text-muted-foreground">
                   Fill in your details and we'll get back to you within 24 hours.
                 </p>
               </CardHeader>
@@ -348,9 +332,14 @@ I want to book a free demo class.`;
                         id="phone"
                         type="tel"
                         value={formData.phone}
-                        onChange={(e) => handleInputChange('phone', e.target.value)}
+                        onChange={(e) => {
+                          if (e.target.value.length <= 11) {
+                            handleInputChange('phone', e.target.value);
+                          }
+                        }}
+                        maxLength={11}
                         className={`mt-1 ${formErrors.phone ? 'border-destructive' : ''}`}
-                        placeholder="03XXXXXXXXX"
+                        placeholder="03228901832"
                       />
                       {formErrors.phone && (
                         <div className="flex items-center space-x-1 mt-1 text-destructive text-sm">
@@ -415,7 +404,7 @@ I want to book a free demo class.`;
                     <Button
                       type="button"
                       variant="outline"
-                      onClick={() => window.open('tel:+9231029892053', '_self')}
+                      onClick={() => window.open('tel:+923228901832', '_self')}
                       className="flex-1 border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground"
                       size="lg"
                     >

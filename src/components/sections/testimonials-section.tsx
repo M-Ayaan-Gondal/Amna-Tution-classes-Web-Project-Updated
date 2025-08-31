@@ -164,7 +164,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
         >
           <div className="max-w-3xl mx-auto">
             <h3 className="font-clash font-bold text-3xl mb-6">
-              Trusted by 100+ Families
+              Trusted by 50+ Families
             </h3>
             <p className="text-lg opacity-90 mb-8 leading-relaxed">
               Join a community of successful students and satisfied parents. Our commitment to 
@@ -179,7 +179,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
                 transition={{ duration: 0.6, delay: 0.8 }}
               >
                 <div className="text-4xl mb-2">👨‍👩‍👧‍👦</div>
-                <div className="text-2xl font-clash font-bold mb-1">100+</div>
+                <div className="text-2xl font-clash font-bold mb-1">50+</div>
                 <div className="opacity-90">Happy Families</div>
               </motion.div>
               
@@ -190,7 +190,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
                 transition={{ duration: 0.6, delay: 1.0 }}
               >
                 <div className="text-4xl mb-2">⭐</div>
-                <div className="text-2xl font-clash font-bold mb-1">5.0</div>
+                <div className="text-2xl font-clash font-bold mb-1">4.5</div>
                 <div className="opacity-90">Average Rating</div>
               </motion.div>
               
@@ -230,10 +230,10 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
                 className="bg-gradient-primary hover:shadow-glow transition-all duration-300 min-w-[200px]"
               >
                 <MessageCircle className="w-5 h-5 mr-2" />
-                Book Free Demo
+                Get Your Best Admission
               </Button>
               <div className="text-sm text-muted-foreground">
-                📞 <span className="font-semibold">031029892053</span>
+                📞 <span className="font-semibold">03228901832</span>
               </div>
             </div>
           </div>

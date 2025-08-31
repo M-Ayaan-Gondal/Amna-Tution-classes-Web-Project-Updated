@@ -45,11 +45,11 @@ const Navigation: React.FC<NavigationProps> = ({ onScrollToSection }) => {
   };
 
   const whatsappClick = () => {
-    window.open('https://wa.me/9231029892053?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20know%20more%20about%20your%20courses.', '_blank');
+    window.open('https://wa.me/923228901832?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20know%20more%20about%20your%20courses.', '_blank');
   };
 
   const callClick = () => {
-    window.open('tel:+9231029892053', '_self');
+    window.open('tel:+923228901832', '_self');
   };
 
   return (
@@ -68,9 +68,11 @@ const Navigation: React.FC<NavigationProps> = ({ onScrollToSection }) => {
               whileHover={{ scale: 1.05 }}
               transition={{ type: "spring", stiffness: 400, damping: 17 }}
             >
-              <div className="w-10 h-10 bg-gradient-primary rounded-xl flex items-center justify-center shadow-glow">
-                <span className="text-primary-foreground font-clash font-bold text-lg">A</span>
-              </div>
+              <img
+                src="/src/assets/amna-logo.jpg"
+                alt="Amna Tution Classes Logo"
+                className="w-10 h-10 rounded-xl object-cover shadow-glow"
+              />
               <div>
                 <h1 className="font-clash font-bold text-lg lg:text-xl text-foreground">
                   Amna Tution Classes

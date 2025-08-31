@@ -90,8 +90,8 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
             <span className="block text-primary">Education</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            With 2+ years of dedicated teaching experience, we provide personalized learning 
-            that adapts to each student's unique needs and learning style.
+            With 3+ years of dedicated teaching experience and also a teacher at Dar-e-Arqam School, Baldia Saeedabad. 
+            We provide personalized learning that adapts to each student's unique needs and learning style. Fees: 1500 per student.
           </p>
         </motion.div>
 
@@ -137,7 +137,7 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 0.8 }}
             >
-              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">2+</div>
+              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">3+</div>
               <div className="text-lg opacity-90">Years Experience</div>
             </motion.div>
             <motion.div
@@ -153,7 +153,7 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 1.2 }}
             >
-              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">100+</div>
+              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">50+</div>
               <div className="text-lg opacity-90">Happy Students</div>
             </motion.div>
           </div>
@@ -175,7 +175,7 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
             className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
           >
             <MessageCircle className="w-5 h-5 mr-2" />
-            Book Free Demo Class
+            Get Your Best Admission
           </Button>
         </motion.div>
       </div>

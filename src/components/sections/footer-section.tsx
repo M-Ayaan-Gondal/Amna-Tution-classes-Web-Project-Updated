@@ -26,14 +26,14 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
     {
       icon: Phone,
       label: 'Phone',
-      value: '031029892053',
-      link: 'tel:+9231029892053',
+      value: '03228901832',
+      link: 'tel:+923228901832',
     },
     {
       icon: MessageCircle,
       label: 'WhatsApp',
-      value: '031029892053',
-      link: 'https://wa.me/9231029892053?text=Hello%20Amna%20Tution%20Classes',
+      value: '03228901832',
+      link: 'https://wa.me/923228901832?text=Hello%20Amna%20Tution%20Classes',
     },
     {
       icon: Mail,
@@ -61,9 +61,11 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
             transition={{ duration: 0.8 }}
           >
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center border border-white/30">
-                <span className="text-white font-clash font-bold text-xl">A</span>
-              </div>
+              <img
+                src="/src/assets/amna-logo.jpg"
+                alt="Amna Tution Classes Logo"
+                className="w-12 h-12 rounded-xl object-cover border border-white/30"
+              />
               <div>
                 <h3 className="font-clash font-bold text-xl">
                   Amna Tution Classes
@@ -74,8 +76,9 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
               </div>
             </div>
             <p className="text-white/80 leading-relaxed mb-6">
-              Personalized learning for every student with 2+ years of experience. 
-              Building strong foundations through concept-based teaching.
+              Personalized learning for every student with 3+ years of experience and also a teacher at 
+              Dar-e-Arqam School, Baldia Saeedabad. Building strong foundations through concept-based teaching. 
+              Fees: 1500 per student. Location: Pakistan, Karachi, Baldia, Sector 5-J, Near Allied School.
             </p>
             <div className="flex items-center space-x-2 text-white/60">
               <span className="text-success">✅</span>
@@ -152,7 +155,7 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
             {/* Quick Contact Buttons */}
             <div className="mt-6 space-y-2">
               <a
-                href="https://wa.me/9231029892053?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20book%20a%20free%20demo%20class."
+                href="https://wa.me/923228901832?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20get%20my%20best%20admission."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200 text-sm font-medium"
@@ -161,7 +164,7 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
                 <span>WhatsApp Now</span>
               </a>
               <a
-                href="tel:+9231029892053"
+                href="tel:+923228901832"
                 className="flex items-center justify-center space-x-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg transition-colors duration-200 text-sm font-medium backdrop-blur-sm border border-white/20"
               >
                 <Phone className="w-4 h-4" />
@@ -180,19 +183,27 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
         >
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-white/60 text-sm text-center md:text-left">
-              <p>© 2024 Amna Tution Classes. All rights reserved.</p>
+              <p>© 2022 Amna Tution Classes. All rights reserved.</p>
             </div>
             <div className="flex items-center space-x-2 text-white/60 text-sm">
               <span>Made with</span>
               <Heart className="w-4 h-4 text-red-400 fill-current" />
-              <span>by dedicated teachers</span>
+              <span>by</span>
+              <a 
+                href="https://ayaan-gondal-portfolio.vercel.app" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-primary-light hover:text-primary transition-colors duration-200 font-medium"
+              >
+                Ayaan Gondal
+              </a>
             </div>
           </div>
           
           {/* Additional Info */}
           <div className="mt-4 text-center">
             <p className="text-white/40 text-xs">
-              Quality education • Small batches • Proven results • Personalized attention
+              Quality education • Small batches • Proven results • Personalized attention • 4.5★ Rating
             </p>
           </div>
         </motion.div>

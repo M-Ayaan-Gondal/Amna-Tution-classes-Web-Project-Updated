@@ -16,15 +16,15 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToContact }) => {
   });
 
   const whatsappClick = () => {
-    window.open('https://wa.me/9231029892053?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20book%20a%20free%20demo%20class.', '_blank');
+    window.open('https://wa.me/923228901832?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20get%20my%20best%20admission.', '_blank');
   };
 
   const callClick = () => {
-    window.open('tel:+9231029892053', '_self');
+    window.open('tel:+923228901832', '_self');
   };
 
   const badges = [
-    { icon: Clock, text: '2+ Years Experience', color: 'bg-primary/10 text-primary' },
+    { icon: Clock, text: '3+ Years Experience', color: 'bg-primary/10 text-primary' },
     { icon: Users, text: 'Small Batches', color: 'bg-accent/10 text-accent-foreground' },
     { icon: Award, text: '90%+ A Grade', color: 'bg-success/10 text-success' },
   ];
@@ -139,14 +139,15 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToContact }) => {
             transition={{ duration: 0.8, delay: 1.4 }}
           >
             <div className="flex items-center space-x-1">
-              {[...Array(5)].map((_, i) => (
+              {[...Array(4)].map((_, i) => (
                 <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
               ))}
-              <span className="ml-2 text-sm">Trusted by 100+ families</span>
+              <Star className="w-4 h-4 fill-yellow-400/50 text-yellow-400" />
+              <span className="ml-2 text-sm">4.5★ Trusted by 50+ families</span>
             </div>
             <div className="h-4 w-px bg-white/20 hidden sm:block"></div>
             <div className="text-sm">
-              <span className="font-semibold">📞 031029892053</span>
+              <span className="font-semibold">📞 03228901832</span>
             </div>
           </motion.div>
         </div>

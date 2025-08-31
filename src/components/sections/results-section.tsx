@@ -203,14 +203,14 @@ const ResultsSection: React.FC<ResultsSectionProps> = ({ onScrollToContact }) =>
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 1.0 }}
         >
-          <h3 className="font-clash font-bold text-2xl mb-6 text-foreground">
-            Key Achievements in 2+ Years
-          </h3>
+            <h3 className="font-clash font-bold text-2xl mb-6 text-foreground">
+              Key Achievements in 3+ Years
+            </h3>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { number: '100+', label: 'Students Taught' },
+              { number: '50+', label: 'Students Taught' },
               { number: '90%+', label: 'A Grade Results' },
-              { number: '2+', label: 'Years Experience' },
+              { number: '3+', label: 'Years Experience' },
               { number: '100%', label: 'Parent Satisfaction' },
             ].map((achievement, index) => (
               <motion.div
@@ -247,7 +247,7 @@ const ResultsSection: React.FC<ResultsSectionProps> = ({ onScrollToContact }) =>
             className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
           >
             <MessageCircle className="w-5 h-5 mr-2" />
-            Book Free Demo Class
+            Get Your Best Admission
           </Button>
         </motion.div>
       </div>
