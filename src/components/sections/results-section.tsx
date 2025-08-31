@@ -85,7 +85,7 @@ const ResultsSection: React.FC<ResultsSectionProps> = ({ onScrollToContact }) =>
   };
 
   return (
-    <section id="results" className="py-20 bg-background" ref={ref}>
+    <section id="results" className="py-20 bg-background overflow-x-hidden" ref={ref}>
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <motion.div

@@ -21,7 +21,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
       relation: 'Parent, Class 7',
       review: 'My son improved from 60% to 85% in just 6 months! Amna Teacher\'s personalized approach and regular feedback made all the difference. The small batch size ensures every child gets proper attention.',
       rating: 5,
-      avatar: 'https://i.pravatar.cc/150?img=10',
+      avatar: 'https://cdn-icons-png.flaticon.com/512/848/848006.png',
       improvement: '60% → 85%',
     },
     {
@@ -29,7 +29,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
       relation: 'Student, Class 5',
       review: 'Urdu and Islamiat became so easy for me after joining Amna Tuition Classes. The teacher explains everything clearly and makes learning fun with interactive methods.',
       rating: 5,
-      avatar: 'https://i.pravatar.cc/150?img=8',
+      avatar: 'https://cdn-icons-png.flaticon.com/512/848/848006.png',
       improvement: 'A+ Grade',
     },
     {
@@ -37,7 +37,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
       relation: 'Student, Class 8',
       review: 'Regular tests helped me stay consistent with my studies. I never miss my homework now and always feel prepared for exams. Thank you Amna Teacher for making me confident!',
       rating: 5,
-      avatar: 'https://i.pravatar.cc/150?img=5',
+      avatar: 'https://cdn-icons-png.flaticon.com/512/848/848006.png',
       improvement: 'Top of Class',
     },
     {
@@ -45,7 +45,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
       relation: 'Parent, Class 3',
       review: 'Great attention to basics for younger kids. My daughter loves going to classes and her foundation in all subjects has become very strong. Highly recommended for primary students.',
       rating: 5,
-      avatar: 'https://i.pravatar.cc/150?img=12',
+      avatar: 'https://cdn-icons-png.flaticon.com/512/848/848006.png',
       improvement: 'Strong Foundation',
     },
   ];
@@ -72,7 +72,7 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
   };
 
   return (
-    <section id="testimonials" className="py-20 bg-secondary/30" ref={ref}>
+    <section id="testimonials" className="py-20 bg-secondary/30 overflow-x-hidden" ref={ref}>
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <motion.div
@@ -232,9 +232,6 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onScrollToCon
                 <MessageCircle className="w-5 h-5 mr-2" />
                 Get Your Best Admission
               </Button>
-              <div className="text-sm text-muted-foreground">
-                📞 <span className="font-semibold">03228901832</span>
-              </div>
             </div>
           </div>
         </motion.div>

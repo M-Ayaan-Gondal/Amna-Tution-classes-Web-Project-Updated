@@ -1,15 +1,17 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
-import { Card, CardContent } from '../ui/card';
-import { Button } from '../ui/button';
-import { Users, BookOpen, Trophy, Clock, MessageCircle } from 'lucide-react';
+import React from "react";
+import { motion } from "framer-motion";
+import { useInView } from "react-intersection-observer";
+import { Card, CardContent } from "../ui/card";
+import { Button } from "../ui/button";
+import { Users, BookOpen, Trophy, Clock, MessageCircle } from "lucide-react";
 
 interface WhyChooseSectionProps {
   onScrollToContact: () => void;
 }
 
-const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }) => {
+const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({
+  onScrollToContact,
+}) => {
   const [ref, inView] = useInView({
     triggerOnce: true,
     threshold: 0.1,
@@ -18,31 +20,35 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
   const features = [
     {
       icon: Users,
-      title: 'Small Group Focus',
-      description: 'Small batches ensure more personalized attention for each student, leading to better understanding and improved performance.',
-      color: 'text-primary',
-      bgColor: 'bg-primary/10',
+      title: "Small Group Focus",
+      description:
+        "Small batches ensure more personalized attention for each student, leading to better understanding and improved performance.",
+      color: "text-primary",
+      bgColor: "bg-primary/10",
     },
     {
       icon: BookOpen,
-      title: 'Concept-Based Learning',
-      description: 'We focus on building strong fundamentals through concept-based learning rather than rote memorization.',
-      color: 'text-accent-foreground',
-      bgColor: 'bg-accent/10',
+      title: "Concept-Based Learning",
+      description:
+        "We focus on building strong fundamentals through concept-based learning rather than rote memorization.",
+      color: "text-accent-foreground",
+      bgColor: "bg-accent/10",
     },
     {
       icon: Trophy,
-      title: 'Proven Results',
-      description: '90%+ of our students achieve A grades. Our track record speaks for itself with consistent excellent results.',
-      color: 'text-success',
-      bgColor: 'bg-success/10',
+      title: "Proven Results",
+      description:
+        "90%+ of our students achieve A grades. Our track record speaks for itself with consistent excellent results.",
+      color: "text-success",
+      bgColor: "bg-success/10",
     },
     {
       icon: Clock,
-      title: 'Regular Assessments',
-      description: 'Regular tests and assessments help track progress and identify areas that need more attention and improvement.',
-      color: 'text-primary-light',
-      bgColor: 'bg-primary-light/10',
+      title: "Regular Assessments",
+      description:
+        "Regular tests and assessments help track progress and identify areas that need more attention and improvement.",
+      color: "text-primary-light",
+      bgColor: "bg-primary-light/10",
     },
   ];
 
@@ -68,7 +74,11 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
   };
 
   return (
-    <section id="why-choose" className="py-20 bg-background" ref={ref}>
+    <section
+      id="why-choose"
+      className="py-20 bg-background overflow-x-hidden"
+      ref={ref}
+    >
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <motion.div
@@ -90,8 +100,10 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
             <span className="block text-primary">Education</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            With 3+ years of dedicated teaching experience and also a teacher at Dar-e-Arqam School, Baldia Saeedabad. 
-            We provide personalized learning that adapts to each student's unique needs and learning style. Fees: 1500 per student.
+            With 3+ years of dedicated teaching experience and also a teacher at
+            Dar-e-Arqam School, Baldia Saeedabad. We provide personalized
+            learning that adapts to each student's unique needs and learning
+            style. Fees: 1500 per student.
           </p>
         </motion.div>
 
@@ -137,7 +149,9 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 0.8 }}
             >
-              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">3+</div>
+              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">
+                3+
+              </div>
               <div className="text-lg opacity-90">Years Experience</div>
             </motion.div>
             <motion.div
@@ -145,7 +159,9 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 1.0 }}
             >
-              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">90%+</div>
+              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">
+                90%+
+              </div>
               <div className="text-lg opacity-90">Students Score A Grade</div>
             </motion.div>
             <motion.div
@@ -153,7 +169,9 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ onScrollToContact }
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 1.2 }}
             >
-              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">50+</div>
+              <div className="text-4xl md:text-5xl font-clash font-bold mb-2">
+                50+
+              </div>
               <div className="text-lg opacity-90">Happy Students</div>
             </motion.div>
           </div>

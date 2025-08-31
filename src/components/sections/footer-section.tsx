@@ -24,18 +24,6 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
 
   const contactInfo = [
     {
-      icon: Phone,
-      label: 'Phone',
-      value: '03228901832',
-      link: 'tel:+923228901832',
-    },
-    {
-      icon: MessageCircle,
-      label: 'WhatsApp',
-      value: '03228901832',
-      link: 'https://wa.me/923228901832?text=Hello%20Amna%20Tution%20Classes',
-    },
-    {
       icon: Mail,
       label: 'Email',
       value: 'amna@gmail.com',
@@ -51,7 +39,7 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
   ];
 
   return (
-    <footer className="bg-gradient-hero text-white py-16" ref={ref}>
+    <footer className="bg-gradient-hero text-white py-16 overflow-x-hidden" ref={ref}>
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Section */}
@@ -152,25 +140,29 @@ const FooterSection: React.FC<FooterSectionProps> = ({ onScrollToSection }) => {
               ))}
             </div>
 
-            {/* Quick Contact Buttons */}
-            <div className="mt-6 space-y-2">
-              <a
-                href="https://wa.me/923228901832?text=Hello%20Amna%20Tution%20Classes%2C%20I%20want%20to%20get%20my%20best%20admission."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200 text-sm font-medium"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp Now</span>
-              </a>
-              <a
-                href="tel:+923228901832"
-                className="flex items-center justify-center space-x-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg transition-colors duration-200 text-sm font-medium backdrop-blur-sm border border-white/20"
-              >
-                <Phone className="w-4 h-4" />
-                <span>Call Now</span>
-              </a>
-            </div>
+         {/* Quick Contact Buttons */}
+<motion.div
+  initial={{ opacity: 0, y: 30 }}
+  animate={inView ? { opacity: 1, y: 0 } : {}}
+  transition={{ duration: 0.8, delay: 0.6 }}
+>
+  <div className="space-y-2 mt-10">
+    <button
+      onClick={() => onScrollToSection('contact')}
+      className="w-full flex items-center justify-center space-x-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition-colors duration-200 text-sm font-medium"
+    >
+      <MessageCircle className="w-4 h-4" />
+      <span>WhatsApp Now</span>
+    </button>
+    <button
+      onClick={() => onScrollToSection('contact')}
+      className="w-full flex items-center justify-center space-x-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg transition-colors duration-200 text-sm font-medium backdrop-blur-sm border border-white/20"
+    >
+      <Phone className="w-4 h-4" />
+      <span>Call Now</span>
+    </button>
+  </div>
+</motion.div>
           </motion.div>
         </div>
 

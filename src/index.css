@@ -6,6 +6,10 @@
 All colors MUST be HSL for consistency.
 */
 
+/* body *{
+  overflow-y: hidden;
+} */
+
 @layer base {
   :root {
     /* Premium Purple Color Palette */

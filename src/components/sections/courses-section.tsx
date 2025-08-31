@@ -58,7 +58,7 @@ const CoursesSection: React.FC<CoursesSectionProps> = ({ onScrollToContact }) =>
   };
 
   return (
-    <section id="courses" className="py-20 bg-secondary/30" ref={ref}>
+    <section id="courses" className="py-20 bg-secondary/30 overflow-x-hidden" ref={ref}>
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <motion.div
